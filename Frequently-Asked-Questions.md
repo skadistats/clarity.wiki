@@ -5,7 +5,9 @@ Welcome to the clarity wiki!
 In some cases, you might find an runtime error saying:
 
 ```
-unknown embedded message of kind SOURCE2/154. Please report this in the corresponding issue: https://github.com/skadistats/clarity/issues/58
+unknown embedded message of kind SOURCE2/154. 
+
+Please report this in the corresponding issue: https://github.com/skadistats/clarity/issues/58
 ```
 
 In this case, @spheenik [describes what an unknown message type is](https://github.com/skadistats/clarity/issues/58#issuecomment-1336178699):
