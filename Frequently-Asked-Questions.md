@@ -1,5 +1,17 @@
 Welcome to the clarity wiki!
 
+## What's the difference between [clarity](https://github.com/skadistats/clarity) and [clarity-examples](https://github.com/skadistats/clarity-examples)?
+
+The two repositories do different things. Choosing which repository to clone and play with entirely depends on what you want to do (what is your use-case? or what you want to contribute to?).
+
+If you are interested in using the clarity library so that you can parse DotA 2 replay games, then you will want to play with the **clarity-examples**. 
+
+If you are interested to understand how the .dem files are processed, or how the data it processed from its protobuf encoding, then you will want to play with the **clarity** library.
+
+## How do I find out the initial game time?
+
+There's an ongoing discussion about how [game time](https://github.com/skadistats/clarity/issues/106) is calculated.
+
 ## What is an unknown message type?
 
 In some cases, you might find an runtime error saying:
