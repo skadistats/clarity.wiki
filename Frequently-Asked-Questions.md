@@ -4,9 +4,21 @@ Welcome to the clarity wiki!
 
 The two repositories do different things. Choosing which repository to clone and play with entirely depends on what you want to do (what is your use-case? or what you want to contribute to?).
 
-If you are interested in using the clarity library so that you can parse DotA 2 replay games, then you will want to play with the **clarity-examples**. 
+### `clarity-examples`
 
-If you are interested to understand how the .dem files are processed, or how the data it processed from its protobuf encoding, then you will want to play with the **clarity** library.
+- You want to write your own parsers for DotA 2 replays
+- You want to analyze data about DotA 2 replays and retrieve the data into your own desired format
+
+### `clarity-analyzer`
+
+- You just want to use a pre-made application that analyzes the DotA 2 replays
+- You just want to see data in a pre-made user interface
+
+### `clarity``
+
+- You want to understand how the .dem files are processed
+- You want to understand how the data it encoded with protobuf
+- You want to contribute to the base library `clarity` used replay parsing
 
 ## How do I find out the initial game time?
 
