@@ -14,7 +14,7 @@ The two repositories do different things. Choosing which repository to clone and
 - You just want to use a pre-made application that analyzes the DotA 2 replays
 - You just want to see data in a pre-made user interface
 
-### `clarity``
+### `clarity`
 
 - You want to understand how the .dem files are processed
 - You want to understand how the data it encoded with protobuf
