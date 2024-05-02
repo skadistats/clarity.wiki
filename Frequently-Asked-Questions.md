@@ -10,7 +10,9 @@ If you are interested to understand how the .dem files are processed, or how the
 
 ## How do I find out the initial game time?
 
-There's an ongoing discussion about how [game time](https://github.com/skadistats/clarity/issues/106) is calculated.
+There are currently ongoing discussions about how game time is calculated.
+
+See [[Calculating game time|Calculating-game-time]].
 
 ## What is an unknown message type?
 
