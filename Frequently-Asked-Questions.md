@@ -1,20 +1,20 @@
 Welcome to the clarity wiki!
 
-## What's the difference between [clarity](https://github.com/skadistats/clarity) and [clarity-examples](https://github.com/skadistats/clarity-examples)?
+## What's the difference between [clarity-examples](https://github.com/skadistats/clarity-examples), [clarity-analyzer](https://github.com/skadistats/clarity-analyzer), and [clarity](https://github.com/skadistats/clarity)?
 
 The two repositories do different things. Choosing which repository to clone and play with entirely depends on what you want to do (what is your use-case? or what you want to contribute to?).
 
-### `clarity-examples`
+### [clarity-examples](https://github.com/skadistats/clarity-examples)
 
 - You want to write your own parsers for DotA 2 replays
 - You want to analyze data about DotA 2 replays and retrieve the data into your own desired format
 
-### `clarity-analyzer`
+### [clarity-analyzer](https://github.com/skadistats/clarity-analyzer)
 
 - You just want to use a pre-made application that analyzes the DotA 2 replays
 - You just want to see data in a pre-made user interface
 
-### `clarity`
+### [clarity](https://github.com/skadistats/clarity)
 
 - You want to understand how the .dem files are processed
 - You want to understand how the data it encoded with protobuf
