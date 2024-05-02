@@ -2,7 +2,7 @@ Welcome to the clarity wiki!
 
 ## What's the difference between [clarity-examples](https://github.com/skadistats/clarity-examples), [clarity-analyzer](https://github.com/skadistats/clarity-analyzer), and [clarity](https://github.com/skadistats/clarity)?
 
-The two repositories do different things. Choosing which repository to clone and play with entirely depends on what you want to do (what is your use-case? or what you want to contribute to?).
+The three repositories do different things. Choosing which repository to clone and play with entirely depends on what you want to do. What is your use-case? What you want to contribute to?
 
 ### [clarity-examples](https://github.com/skadistats/clarity-examples)
 
