@@ -1,4 +1,3 @@
-## Understanding Match Metadata and Replay Files in Dota 2
 Dota 2 match data is structured with specific metadata that can be retrieved from the Game Coordinator (GC). The relevant response message is CMsgClientToGCGetMatchMetaDataResponse, which provides essential match-related details.
 
 When working with replay files, you can derive key identifiers from the replay URL. Consider the following example:
